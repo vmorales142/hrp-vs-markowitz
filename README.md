@@ -4,7 +4,7 @@ Does unsupervised machine learning build more robust portfolios than classical m
 
 This project compares **Hierarchical Risk Parity (HRP)** (López de Prado, 2016) with **global minimum-variance Markowitz**, a **1/N** portfolio and a **60/40** benchmark. The universe is 37 assets: 30 S&P 500 stocks across sectors, 5 crypto assets, gold (GLD) and long Treasuries (TLT). The sample runs from 2019 to 2024 with daily data.
 
-MSc in Economic Research (UNED), course *Computational Tools for Economic Research*, grade 9/10. The full report (in Spanish) is in [`docs/report_es.pdf`](docs/report_es.pdf).
+MSc in Economic Research (UNED), course *Computational Tools for Economic Research*, grade 9/10. Full report: [English](docs/report_en.pdf) · [Spanish, original](docs/report_es.pdf).
 
 ## Results
 
@@ -65,7 +65,7 @@ Outputs (figures and CSV tables) are written to `src/`. The versions used in the
 ```
 src/        Python scripts, run in the order above
 results/    figures/ and tables/ from the run used in the report
-docs/       full report (Spanish)
+docs/       full report in English (report_en.pdf) and the original in Spanish (report_es.pdf)
 ```
 
 Code comments and output file names are in Spanish, as submitted for the course.
